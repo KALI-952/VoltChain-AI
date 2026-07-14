@@ -1,0 +1,34 @@
+﻿city,manufacturer,charging_stations,fast_charging_available,service_centers,average_lead_time_days,spare_parts,deployment_status
+Delhi,Tata Motors,320,Yes,65,20,High,Excellent
+Delhi,Mahindra,250,Yes,52,22,High,Excellent
+Delhi,SWITCH Mobility,185,Yes,24,35,Medium,Good
+Delhi,Ashok Leyland,210,Yes,40,30,High,Good
+Delhi,Montra Electric,95,Yes,12,42,Medium,Moderate
+Delhi,Euler Motors,140,Yes,18,30,Medium,Good
+Mumbai,Tata Motors,285,Yes,58,18,High,Excellent
+Mumbai,Mahindra,235,Yes,46,20,High,Excellent
+Mumbai,SWITCH Mobility,160,Yes,20,35,Medium,Good
+Mumbai,Ashok Leyland,185,Yes,36,30,High,Good
+Bengaluru,Tata Motors,295,Yes,60,20,High,Excellent
+Bengaluru,Mahindra,245,Yes,48,22,High,Excellent
+Bengaluru,Euler Motors,165,Yes,22,28,Medium,Good
+Bengaluru,Montra Electric,155,Yes,28,30,High,Excellent
+Chennai,Tata Motors,240,Yes,55,22,High,Excellent
+Chennai,Ashok Leyland,230,Yes,48,24,High,Excellent
+Chennai,Montra Electric,175,Yes,34,25,High,Excellent
+Hyderabad,Tata Motors,205,Yes,42,25,High,Good
+Hyderabad,Mahindra,185,Yes,38,25,High,Good
+Hyderabad,EKA Mobility,85,Yes,10,45,Medium,Moderate
+Pune,Tata Motors,180,Yes,40,20,High,Good
+Pune,Mahindra,170,Yes,36,22,High,Good
+Kolkata,Tata Motors,155,Yes,35,28,High,Good
+Kolkata,SWITCH Mobility,82,Yes,12,45,Medium,Moderate
+Ahmedabad,Tata Motors,175,Yes,38,22,High,Good
+Ahmedabad,Mahindra,160,Yes,32,24,High,Good
+Jaipur,Tata Motors,110,Yes,25,30,Medium,Moderate
+Jaipur,Mahindra,95,Yes,20,30,Medium,Moderate
+Lucknow,Tata Motors,105,Yes,22,30,Medium,Moderate
+Patna,Tata Motors,52,Yes,10,40,Medium,Limited
+Ranchi,Tata Motors,38,Yes,8,38,Medium,Limited
+Ranchi,Mahindra,28,Yes,6,42,Medium,Limited
+Bhubaneswar,Tata Motors,62,Yes,12,35,Medium,Moderate

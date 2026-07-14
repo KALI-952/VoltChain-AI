@@ -1,0 +1,44 @@
+﻿model,manufacturer,battery_kwh,battery_chemistry,certified_range_km,battery_warranty_years,expected_cycle_life,calendar_fade_per_year_percent,cycle_fade_per_efc_percent,battery_initial_soh
+Ace EV,Tata Motors,21.3,LFP,161,8,4000,2,0.005,100
+Ace EV 1000,Tata Motors,21.3,LFP,161,8,4000,2,0.005,100
+Intra EV,Tata Motors,28.2,LFP,230,8,4000,2,0.005,100
+Ultra EV 9/7,Tata Motors,200,LFP,250,8,4000,2,0.005,100
+Ultra EV 9/9,Tata Motors,200,LFP,250,8,4000,2,0.005,100
+Starbus EV 9/12,Tata Motors,250,LFP,300,8,4000,2,0.005,100
+eSupro Cargo,Mahindra,35,LFP,170,7,4000,2,0.005,100
+eSupro Van,Mahindra,35,LFP,170,7,4000,2,0.005,100
+Treo Zor Delivery Van,Mahindra,10.2,LFP,125,3,4000,2,0.005,100
+ZEO Pickup XL,Mahindra,21.3,LFP,180,7,4000,2,0.005,100
+Circuit Electric Bus,Ashok Leyland,250,LFP,250,8,4000,2,0.005,100
+SWITCH EiV 12,SWITCH Mobility,231,LFP,300,8,4000,2,0.005,100
+SWITCH EiV 22,SWITCH Mobility,450,LFP,250,8,4000,2,0.005,100
+SWITCH IeV3,SWITCH Mobility,32,LFP,120,8,4000,2,0.005,100
+HiLoad Cargo X,Euler Motors,30,LFP,170,5,4000,2,0.005,100
+HiLoad EV,Euler Motors,30,LFP,170,5,4000,2,0.005,100
+eSupro Cargo Van,Mahindra,35,LFP,170,7,4000,2,0.005,100
+ZEO,Mahindra,21.3,LFP,160,7,4000,2,0.005,100
+Treo Zor,Mahindra,10.2,LFP,125,3,4000,2,0.005,100
+Luxury Coach EV,JBM,350,LFP,350,8,4000,2,0.005,100
+ECOLIFE Electric Bus,JBM,324,LFP,250,8,4000,2,0.005,100
+EKA 12M Bus,EKA Mobility,250,LFP,300,8,4000,2,0.005,100
+EKA 3.5T,EKA Mobility,80,LFP,200,8,4000,2,0.005,100
+EKA 6T,EKA Mobility,150,LFP,220,8,4000,2,0.005,100
+EKA 9M Bus,EKA Mobility,220,LFP,250,8,4000,2,0.005,100
+EViator 350,Montra Electric,80,LFP,245,7,4000,2,0.005,100
+EViator 350L,Montra Electric,80,LFP,245,7,4000,2,0.005,100
+EViator 350L+,Montra Electric,80,LFP,245,7,4000,2,0.005,100
+Rhino 5538 EV,Montra Electric,282,LFP,350,8,4000,2,0.005,100
+Super Cargo eCX,Montra Electric,18.5,LFP,170,7,4000,2,0.005,100
+Rage+,Omega Seiki,21.3,LFP,151,5,4000,2,0.005,100
+Rage+ Rapid EV,Omega Seiki,21.3,LFP,151,5,4000,2,0.005,100
+Stream City Qik,Omega Seiki,15,LFP,126,5,4000,2,0.005,100
+Prima E.55S Tractor,Tata Motors,350,LFP,250,8,4000,2,0.005,100
+AVTR Electric Tractor,Ashok Leyland,300,LFP,300,8,4000,2,0.005,100
+FH Electric Tractor,Volvo Trucks,540,NMC,300,8,2500,2.8,0.008,100
+eActros 600 Tractor,Mercedes-Benz,621,LFP,500,10,4000,2,0.005,100
+45R Electric Tractor,Scania,624,NMC,350,8,2500,2.8,0.008,100
+FE Electric Refuse Truck,Volvo Trucks,376,NMC,220,8,2500,2.8,0.008,100
+D Z.E. Refuse Truck,Renault Trucks,300,NMC,200,8,2500,2.8,0.008,100
+eCollect Refuse Truck,Dennis Eagle,300,LFP,160,8,4000,2,0.005,100
+8R Electric Refuse Truck,BYD,348,LFP,210,8,4000,2,0.005,100
+LR Electric Refuse Truck,Mack Trucks,376,NMC,230,8,2500,2.8,0.008,100
