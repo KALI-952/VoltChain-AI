@@ -1,0 +1,7 @@
+﻿class_id,vehicle_class,representative_model,purchase_price_lakh,mileage_kmpl,maintenance_rs_per_km,insurance_per_year,resale_percent_5yr
+2,Mini Truck,Tata Ace Diesel,6.8,21,1.2,18000,45
+3,Pickup,Mahindra Bolero Pickup,8.7,17,1.5,22000,45
+5,LCV,Tata Ultra T.7,18.5,8,2.8,60000,40
+6,Bus,Ashok Leyland Diesel Bus,42,3.8,6,180000,35
+7,Refuse Truck,BharatBenz Refuse Truck,55,2.8,7.5,220000,35
+8,Tractor,Tata Prima Diesel Tractor,48,3.2,6.5,210000,35

@@ -1,0 +1,5 @@
+﻿parameter,value
+electricity_price_rs_per_kwh,8.5
+diesel_price_rs_per_litre,93
+subsidy_percent,10
+battery_cost_rs_per_kwh,12000
